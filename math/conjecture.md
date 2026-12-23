@@ -12,4 +12,6 @@ This is an almost-sure statement. An exceptional infinite sequence of tie choice
 
 With gap n − 1 or n + 1 the unordered slot pairs are the same modulo 2n. For even n each gap is coprime to 2n. The graph is a single even cycle and its perfect matchings give the even and odd launch sets. Feasibility alone cannot settle the conjecture. For odd n there are two odd cycles, so the parity assumption is essential.
 
-The checked note proves a persistent one-tick slowdown for n − 1 and excludes a tie-independent slowdown of that particular form for n + 1. Full convergence at n = 6 follows separately from the finite graph. A larger recurrent class could in principle have varying delays or varying launch patterns.
+[New analysis and proofs](convergence.md) · [Exhaustive checks](../src/README.md#convergence-check)
+
+The checked note proves a persistent one-tick slowdown for n − 1 and excludes a tie-independent slowdown of that particular form for n + 1. The follow-up extends the fixed-timetable exclusion to every positive common extra delay. Exhaustive checks establish convergence for n = 4, 6, 8 and 10. The boundary case n = 2 also passes. A larger recurrent class could in principle have varying delays or varying launch patterns.
