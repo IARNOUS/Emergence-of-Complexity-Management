@@ -4,3 +4,9 @@ __pycache__/
 *.asv
 matlab_*.csv
 .DS_Store
+
+/src/certificate_*.csv
+/src/classes_*.csv
+/src/baseline/press
+/src/baseline/runs.csv
+/src/Gap_Study_Checked.pdf
